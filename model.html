@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota Indonesia</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+     <div class="container">
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="image/logo.png" alt="" style="height: 60px; width: 85px; color: white; "></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent"> 
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link ml-3" href="index.html">Home<span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item active ml-3">
+                        <a class="nav-link" href="model.html">Model</a>
+                    </li>
+                   <li class="nav-item active ml-3">
+                       <a class="nav-link" href="promo.html">Promo</a>
+                   </li>
+                   <li class="nav-item active ml-3">
+                       <a class="nav-link" href="dealer.html">Dealer Terdekat</a>
+                   </li>
+                   <li class="nav-item dropdown active ml-3">
+                        <a class="nav-link dropdown-toggle" href="model.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"  aria-expanded="false">Kontak</a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item" href="https://instagram.com" >instagram</a>
+                            <a class="dropdown-item" href="https://facebook.com">Facebook</a>
+                            <a class="dropdown-item" href="https://tiktok.com">Tiktok</a>
+                            <a class="dropdown-item" href="https://whatsapp.com">Whatsapp</a>
+                        </div>
+                    </li>
+                </ul>
+                <form class="form-inline my-2 my-lg-0">
+                    <input class="form-control mr-sm-2" type="search" placeholder="Cari Disini..." aria-label="Search">
+                    <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">Cari</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+<div class="container" style="margin-top: 130px;">
+<h2 class="heading-produk font-weight-bold text-center">Toyota Models</h2>
+<p class="text-muted mb-4 text-center">OTR Medan Price</p>
+</div>
+
+    <!-- selection -->
+<section class="container text-center">
+    <ul class="nav vehicle-tabs" id="kategoriFilter">
+        <li class="nav-item">
+          <a class="nav-link active" href="#" data-filter="all">All</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" data-filter="MPV">MPV</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" data-filter="SUV">SUV</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" data-filter="Hatchback">Hatchback</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" data-filter="Sedan">Sedan</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" data-filter="Commercial">Commercial</a>
+        </li>
+    </ul>
+</section>
+
+<!-- daftar produk -->
+<section class="container my-4">
+    <div class="row  bg-success justify-content-start" id="mobilList">
+
+    <!-- CARD -->
+    <!-- <div class="col-md-4  mb-4">
+        <div class="car-card p-3 h-100 mobil-item" data-category="MPV" >
+            <a href="innova zenix hybird.html" class="text-dark text-decoration-none">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Kijang Innova Zenix</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp474.700.000</strong>
+                    </p>
+                    <span class="badge badge-outline">HYBRID</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/MPV/all new kijang innova zenix hybrid/" class="img-fluid">
+                </div>           
+            </div>
+        </a>
+        </div>
+    </div> -->
+
+    <div class="col-md-4 mb-4 mobil-item" data-category="MPV">
+        <a href="all new voxy.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Voxy</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp631.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/MPV/all new voxy/model voxy.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+      
+    <div class="col-md-4 mb-4 mobil-item" data-category="MPV">
+        <a href="vellfire hybrid.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Vellfire Hybrid </h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp1.872.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/MPV/all new vellfire hybrid/model vellfire.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="MPV">
+        <a href="Alphard.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100" >
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Alphard Hybird</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp1.737.400.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINEL</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/MPV/all new alphard hybrid/model alphard.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="MPV">
+        <a href="innova zenix.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100" >
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Kijang Inova Zenix</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp437.300.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/MPV/all new kijang innova zenix/model kijang zenix.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="MPV">
+        <a href="Avanza.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Avanza</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp243.700.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/MPV/all nw avanza/model avanza.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+
+    <!-- test -->
+     <div class="col-md-4 mb-4 mobil-item" data-category="MPV">
+        <a href="Avanza.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">Mobil Test</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp243.700.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/MPV/all nw avanza/model avanza.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+
+    <div class="col-md-4 mb-4 mobil-item" data-category="SUV">
+        <a href="new land cruiser.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Land Cruiser </h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp2.635.400.000</strong>
+                    </p>
+                    <span class="badge badge-outline">DIESEL</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SUV/all new land cruiser/model land cr.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="SUV">
+        <a href="newcorollacross.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Corolla Cross</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp605.500.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SUV/all new corolla cross/model corolla cros.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+
+    <div class="col-md-4 mb-4 mobil-item" data-category="SUV">
+        <a href="new land cruiser.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Fortuner GR Sport</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp782.600.000</strong>
+                    </p>
+                    <span class="badge badge-outline">DIESEL </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SUV/new fortuner gr suport/model fortuner gr sport.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+
+    <div class="col-md-4 mb-4 mobil-item" data-category="SUV">
+        <a href="new fortuner.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Fortuner</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp619.500.000</strong>
+                    </p>
+                    <span class="badge badge-outline">DIESEL</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SUV/new fortuner/model fortuner.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+
+    <div class="col-md-4 mb-4 mobil-item" data-category="SUV">
+        <a href="new yariss cross.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Yaris Cross</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp448.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SUV/all new yaris cros/model yaris cros.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>    
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="SUV">
+        <a href="new raize gr sport.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Raize GR Sport</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp242.200.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SUV/all new raize gr suport/model reize.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+
+    <div class="col-md-4 mb-4 mobil-item" data-category="Hatchback">
+        <a href="yaris gr sport.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Yaris GR Sport</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp347.400.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/HATCHBACK/new yaris gr sport/model yaris st.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Hatchback">
+        <a href="agya gr.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Agya GR Sport</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp237.600.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/HATCHBACK/new agya gr sport/model agya sp.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Hatchback">
+        <a href="agya stylix.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Agya Stylix</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp137.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/HATCHBACK/new agya stylix/model agya st.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Hatchback">
+        <a href="gr yaris.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New GR Yaris</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp1.196.600.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/HATCHBACK/gr yaris/model.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Hatchback">
+        <a href="corolla gr.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New GR Corolla</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Call Nearest Dealer</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/HATCHBACK/all new gr corolla/model corolla.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Sedan">
+        <a href="New Camry.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Camry</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp855.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SEDANN/new camry/model camry.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Sedan">
+        <a href="New GR Supra.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New GR Supra</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp2.273.900.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SEDANN/new gr supra/model supra.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Sedan">
+        <a href="all new gr 86.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New GR 86</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp1.052.400.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SEDANN/all new gr 86/model 86.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Sedan">
+        <a href="all new vios.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Vios</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp375.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/SEDANN/all new vios/model vios.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Commercial">
+        <a href="allnewhiluxrangga.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">All New Hilux Rangga</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp194.300.000</strong>
+                    </p>
+                    <span class="badge badge-outline">DIESEL</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/COMMERCIAL/all new hilux rangga/model rangga.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Commercial">
+        <a href="newdyna.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Dyna</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp509.300.000</strong>
+                    </p>
+                    <span class="badge badge-outline">DIESEL</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/COMMERCIAL/new dyna/model dyna.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Commercial">
+        <a href="newhiluxdcab.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Hilux D Cab</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp456.300.000</strong>
+                    </p>
+                    <span class="badge badge-outline">GASOLINE </span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/COMMERCIAL/new hilux d cab/model d cab.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Commercial">
+        <a href="newhiluxscab.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Hilux S Cab</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp416.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">DIESEL</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/COMMERCIAL/new hilux s cab/model s cab.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+
+    
+    <div class="col-md-4 mb-4 mobil-item" data-category="Commercial">
+        <a href="newhaicepremio.html" class="text-dark text-decoration-none">
+        <div class="car-card p-3 h-100 ">
+            <div class="row no-gutters align-items-center">
+                <div class="col-7">
+                    <h5 class="font-weight-bold">New Haice Premio</h5>
+                    <p class="text-muted mb-2">
+                    Starting from <strong>Rp678.800.000</strong>
+                    </p>
+                    <span class="badge badge-outline">DIESEL</span>
+                </div>
+                <div class="col-5 text-right position-relative">
+                    <span class="badge badge-danger badge-new">NEW!</span>
+                    <img src="image/COMMERCIAL/new haice premio/model premio.jpg" class="img-fluid">
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+    </div>
+</section>
+</div>
+
+<!-- footer -->
+<footer class="bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- BRAND -->
+      <div class="col-md-4 mb-4">
+        <h5 class="font-weight-bold">TOYOTA</h5>
+        <p class="small text-muted">
+          Toyota berkomitmen menghadirkan kendaraan berkualitas tinggi
+          dengan inovasi dan teknologi terbaik untuk mobilitas Indonesia.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="col-md-2 mb-4">
+        <h6 class="font-weight-bold">Menu</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="footer-link">Beranda</a></li>
+          <li><a href="model.html" class="footer-link">Model</a></li>
+          <li><a href="promo.html" class="footer-link">Promo</a></li>
+          <li><a href="dealer.html" class="footer-link">Dealer Terdekat</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="col-md-3 mb-4">
+        <h6 class="font-weight-bold">Layanan</h6>
+        <ul class="list-unstyled">
+          <li><a href="dealer.html" class="footer-link">Dealer Resmi</a></li>
+          <li><a href="" class="footer-link"  tabindex="-1" data-toggle="modal" data-target="#halamankosong">Test Drive</a></li>
+          <li><a href="" class="footer-link"  tabindex="-1" data-toggle="modal" data-target="#halamankosong">Servis & Suku Cadang</a></li>
+          <li><a href="" class="footer-link"  tabindex="-1" data-toggle="modal" data-target="#halamankosong">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-md-3 mb-4">
+        <h6 class="font-weight-bold">Kontak</h6>
+        <p class="small text-muted mb-1">Jl. Prof.H.M.Yamin No.173</p>
+        <p class="small text-muted mb-1">Kisaran, Sumatera Utara</p>
+        <p class="small text-muted mb-1">Email: info@toyota.co.id</p>
+        <p class="small text-muted">Telp: (021) 1234 5678</p>
+      </div>
+    </div>
+
+    <hr class="bg-secondary">
+
+    <div class="text-center pb-3 small text-muted">
+      © 2026 Toyota Indonesia. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+    <!-- koneksi js -->
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/all.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
